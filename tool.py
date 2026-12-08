@@ -64,6 +64,9 @@ def write_output(final_state: dict) -> None:
         error = output_data["errors"][-1].strip()
         if error and "\n" not in error:
             print("Error:", error)
+
+    if recipe_path.is_file():
+        print("Recipe generated:", recipe_path)
     print("Metadata written to:", metadata_path)
 
 
